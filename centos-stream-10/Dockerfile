@@ -22,6 +22,7 @@ RUN \
     clang \
     cppunit \
     cppunit-devel \
+    diffutils \
     ed \
     expat-devel \
     file \

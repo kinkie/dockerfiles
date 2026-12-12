@@ -18,10 +18,9 @@ _EOF
 promote() {
     local target=$1
     echo "promoting $target:stable -> oldstable"
-    docker buildx imagetools create -t $registry/buildfarm-$target:oldstable $registry/buildfarm-$target:stable && \
-    echo "promoting $target:latest -> stable" && \
-    docker buildx imagetools create -t $registry/buildfarm-$target:stable $registry/buildfarm-$target:latest || \
-    true
+    docker buildx imagetools create -t $registry/buildfarm-$target:oldstable $registry/buildfarm-$target:stable || true
+    echo "promoting $target:latest -> stable"
+    docker buildx imagetools create -t $registry/buildfarm-$target:stable $registry/buildfarm-$target:latest || true
 }
 
 cd $(dirname $0)/..
