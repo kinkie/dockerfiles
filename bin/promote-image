@@ -1,7 +1,8 @@
 #!/bin/bash
 
 # registry="ghcr.io/kinkie"
-registry=docker.io/squidcache
+#registry=docker.io/squidcache
+registry=squidcache
 
 help() {
     cat <<_EOF
