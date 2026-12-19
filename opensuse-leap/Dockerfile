@@ -19,7 +19,9 @@ RUN \
     ccache \
     clang15 \
     cppunit-devel \
+    diffutils \
     ed \
+    findutils \
     gcc13-c++ \
     git \
     libgnutls-devel \
