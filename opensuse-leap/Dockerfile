@@ -17,12 +17,12 @@ RUN \
     automake \
     bzip2 \
     ccache \
-    clang15 \
+    clang \
     cppunit-devel \
     diffutils \
     ed \
     findutils \
-    gcc13-c++ \
+    gcc-c++ \
     git \
     libgnutls-devel \
     gnutls \

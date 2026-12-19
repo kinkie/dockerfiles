@@ -17,14 +17,15 @@ RUN \
     ccache \
     clang \
     cppunit-devel \
-    diff \
+    diffutils \
     ed \
-    find \
+    findutils \
     gawk \
     gcc-c++ \
     git \
     libgnutls-devel \
     gnutls \
+    gzip \
     libcap-devel \
     libexpat-devel \
     libltdl7 \
@@ -33,8 +34,10 @@ RUN \
     libtool \
     libxml2-devel \
     make \
+    pandoc \
     pkg-config \
     which \
+    xz \
   && \
   zypper --non-interactive clean
 RUN \
