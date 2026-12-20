@@ -26,6 +26,7 @@ RUN \
     clang \
     git \
     gnutls-bin \
+    libtdb-dev \
     libtool-bin \
   && \
   apt-get autoremove -y && \
