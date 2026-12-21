@@ -17,8 +17,8 @@ RUN \
   . /etc/os-release && \
   echo "deb-src mirror://mirrors.ubuntu.com/mirrors.txt ${VERSION_CODENAME} main" >> /etc/apt/sources.list && \
   apt-get update && \
-  apt-get upgrade --no-install-recommends -y && \
   apt-get build-dep -y squid && \
+  apt-get upgrade --no-install-recommends -y && \
   apt-get install --no-install-recommends -y \
     autoconf-archive \
     ca-certificates \
