@@ -43,7 +43,7 @@ RUN \
     make \
     nettle-devel \
     openldap-devel \
-    openssl-devel \
+    openssl3-devel \
     pandoc \
     pam-devel \
     perl-Pod-MinimumVersion \
